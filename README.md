@@ -1,0 +1,1 @@
+Manual de um kit educacional de baixo custo composto por um veículo terrestre e atividades relacionadas a veículos subaquáticos operados remotamente (ROVs). Desenvolvida em uma disciplina extensionista de graduação, a proposta integra educação STEM, cultura maker, aprendizagem baseada em projetos, sustentabilidade e alinhamento à BNCC. 
